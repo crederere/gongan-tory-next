@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+@theme {
+  --color-warm-50: #faf8f5;
+  --color-warm-100: #f3efe8;
+  --color-warm-200: #e8e0d4;
+  --color-warm-300: #d4c8b5;
+  --color-warm-400: #bba892;
+  --color-warm-500: #a18c72;
+  --color-warm-600: #8b7460;
+  --color-warm-700: #725e4e;
+  --color-warm-800: #5e4e42;
+  --color-warm-900: #4e4138;
+  --color-warm-950: #2a2219;
+
+  --color-sage-50: #f4f7f4;
+  --color-sage-100: #e5ebe5;
+  --color-sage-200: #cdd9cd;
+  --color-sage-300: #a8bfa8;
+  --color-sage-400: #7d9c7d;
+  --color-sage-500: #5d805d;
+  --color-sage-600: #4a674a;
+  --color-sage-700: #3d533d;
+  --color-sage-800: #334433;
+  --color-sage-900: #2b392b;
+
+  --color-accent: #c4956a;
+  --color-accent-dark: #a87b52;
+  --color-accent-light: #e8cdb3;
+
+  --font-sans: 'Pretendard Variable', 'Pretendard', -apple-system, BlinkMacSystemFont, system-ui, 'Noto Sans KR', sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-tap-highlight-color: transparent;
+  }
+  body {
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    color: #2a2219;
+    background: #faf8f5;
+  }
+  ::selection {
+    background: #e8cdb3;
+    color: #2a2219;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  .mask-fade-b {
+    mask-image: linear-gradient(to bottom, black 60%, transparent);
+  }
+}
